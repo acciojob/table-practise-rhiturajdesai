@@ -1,16 +1,22 @@
-/*  your css code here. If applicable */
-table, tr, th, td {
-	border: 1px solid black;
-	border-collapse: separate;
-	padding: 5px;
-}
-.table{
-	background-color: Yellow;
-	margin: 10px auto;
+table {
+    background-color: yellow;
+    margin: 20px auto;
+    border: 1px solid black;
+
+    /* THIS creates space between cell borders */
+    border-collapse: separate;
+    border-spacing: 5px;
 }
 
 th, td {
-    padding: 7px 15px;
+    border: 1px solid black;
+    padding: 10px 20px;
     font-weight: bold;
     text-align: center;
+}
+
+caption {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 10px;
 }
